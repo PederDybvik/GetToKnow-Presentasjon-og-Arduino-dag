@@ -1,2 +1,57 @@
 # GetToKnow-Presentasjon-og-Arduino-dag
-Oversikt over 8 Timers plan for en IT getToKnow
+
+Oversikt over 8 Timers plan for en IT-getToKnow
+
+## 🔧 Forberedelser
+
+Før selve dagen, bør man gjennomføre følgene:
+
+- Lag en presentasjon av deg selv (se vedlagt mal)
+- Innstalere nødvendig programvare for å bruke Arduino (se vedlagt guide)
+
+## 📅 Tidsplan
+
+| Tid | Aktivitet |
+|-----|-----------|
+| 08:30 - 10:00 | Hilsing og presentasjon av seg selv |
+| 10:00 - 11:00 | Introduksjon / brainstorming av Arduino-oppgave |
+| 11:00 - 12:00 | En bedre lunsj |
+| 12:00 - 16:00| Arduino-oppgave |
+| 15:00 ish| Fotografering |
+| 16:00 - 16:30 | Avslutting |
+
+## 🧑‍🏫 Presentere seg selv
+
+Ex-lærlinger presenterer seg, deretter presenterer lærlingene seg, de med lengst erfaring først.
+
+Bruk mal som ligger vedlagt i repo. Prestentasjonen skal forberedes før selve dagen.
+
+## 🧠 Arduino-oppgave
+
+Før lunsj gjelder det å planlegge best mulig, etter lunsj setter vi i gang. Her er noen tips for suksess:
+
+### 🛠️ Tips for Suksess
+
+1. **Planlegg før bygging**
+
+   - Sett av tid i begynnelsen på å forstå oppgaven, planlegge prosjektet nøye og bestemme hvilke moduler man skal bruke
+   - Skisser et grunnleggende kretsdiagram før du kobler noe
+   - Det tar tid å sette opp ledninger og moduler riktig, sett av tid til det
+   - I dette repoet ligger det vedlagt en liste over alle tilgjengelige komponenter.
+
+2. **Del og erobre**
+
+   - Kartlegg gruppemedlemmenes egenskaper(Hvem er egnet til å gjøre hvilke roller)
+   - Tildel forskjellige oppgaver til gruppemedlemmer (koding, kobling, testing, osv.)
+   - Samarbeid effektivt for å maksimere tidsgrensen
+   - Ha en tydelig leder
+
+3. **Hold det enkelt**
+
+   - Start med en enkel fungerende prototype, legg deretter til funksjoner hvis tiden tillater det
+   - Et enkelt, godt utført prosjekt er bedre enn et komplekst, uferdig ett
+
+4. **Test tidlig og ofte**
+
+   - Test koden og kretsene trinnvis
+   - Ikke vent til slutten med å teste hele prosjektet
