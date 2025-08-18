@@ -16,9 +16,9 @@ Før selve dagen, bør man gjennomføre følgene:
 | 08:30 - 10:00 | Hilsing og presentasjon av seg selv             |
 | 10:00 - 11:00 | Introduksjon / brainstorming av Arduino-oppgave |
 | 11:00 - 12:00 | En bedre lunsj                                  |
-| 12:00 - 16:00 | Arduino-oppgave                                 |
-| 15:00 ish     | Fotografering                                   |
-| 16:00 - 16:30 | Avslutting                                      |
+| 12:00 - 14:30 | Arduino-oppgave                                 |
+| 14:30 - 15:30 | CGI presentasjon / Fotografering               |
+| 15:30 - 16:30 | Siste innspurt Arduino-oppgave / Avslutting    |
 
 ## 🧑‍🏫 Presentere seg selv
 
