@@ -8,6 +8,7 @@ Før selve dagen, bør man gjennomføre følgene:
 
 - Lag en presentasjon av deg selv (se ./presentasjon-om-meg-selv-mal.pptx eller ./PresentasjonOmMegSelv/slides.md for mal til presentasjon)
 - Installere nødvendig programvare for å bruke Arduino (se vedlagt guide)
+- Evt: Se på ./eksempelprosjekter.md for inspirasjon.
 
 ## 📅 Tidsplan
 
@@ -28,7 +29,11 @@ Bruk mal som ligger vedlagt i repo. Presentasjonen skal forberedes før selve da
 
 ## 🧠 Arduino-oppgave
 
-Før lunsj gjelder det å planlegge best mulig, etter lunsj setter vi i gang. Her er noen tips for suksess:
+Før lunsj gjelder det å planlegge best mulig, etter lunsj setter vi i gang.
+
+Gjerne se filen eksempelprosjekter.md for inspirasjon.
+
+Her er noen tips for suksess:
 
 ### 🛠️ Tips for Suksess
 
