@@ -6,7 +6,7 @@ Oversikt over 8 timers plan for en IT-getToKnow
 
 Før selve dagen, bør man gjennomføre følgene:
 
-- Lag en presentasjon av deg selv (se vedlagt mal)
+- Lag en presentasjon av deg selv (se ./presentasjon-om-meg-selv-mal.pptx eller ./PresentasjonOmMegSelv/slides.md for mal til presentasjon)
 - Installere nødvendig programvare for å bruke Arduino (se vedlagt guide)
 
 ## 📅 Tidsplan
